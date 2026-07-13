@@ -1,0 +1,13 @@
+ecommerce_sales:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('GREENPLUM_HOST', 'greenplum') }}"
+      port: "{{ env_var('GREENPLUM_PORT', '5432') | int }}"
+      user: "{{ env_var('GREENPLUM_USER', 'gpadmin') }}"
+      password: "{{ env_var('GREENPLUM_PASSWORD', 'gpadmin') }}"
+      dbname: "{{ env_var('GREENPLUM_DB', 'sales') }}"
+      schema: analytics
+      threads: 4
+

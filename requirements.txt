@@ -1,0 +1,11 @@
+apache-airflow-providers-amazon==9.15.0
+apache-airflow-providers-postgres==6.4.0
+apache-airflow-providers-standard==1.6.0
+boto3==1.40.15
+clickhouse-connect==0.8.18
+dbt-postgres==1.9.0
+minio==7.2.16
+pandas==2.2.3
+psycopg2-binary==2.9.10
+pyarrow==20.0.0
+requests==2.32.4

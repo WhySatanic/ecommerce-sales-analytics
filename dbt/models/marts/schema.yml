@@ -1,0 +1,16 @@
+version: 2
+models:
+  - name: daily_sales_kpis
+    columns:
+      - name: order_date
+        tests: [not_null, unique]
+      - name: net_revenue
+        tests: [not_null]
+  - name: category_sales
+    columns:
+      - name: category
+        tests: [not_null]
+  - name: product_sales
+    columns:
+      - name: product_id
+        tests: [not_null]

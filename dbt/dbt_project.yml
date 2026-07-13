@@ -1,0 +1,15 @@
+name: ecommerce_sales
+version: 1.0.0
+config-version: 2
+profile: ecommerce_sales
+model-paths: ["models"]
+clean-targets: ["target", "dbt_packages"]
+models:
+  ecommerce_sales:
+    staging:
+      +schema: stage
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table
+

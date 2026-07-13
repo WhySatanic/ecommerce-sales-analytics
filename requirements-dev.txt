@@ -1,0 +1,4 @@
+boto3==1.40.15
+pandas==2.2.3
+pytest==8.4.1
+requests==2.32.4
