@@ -4,7 +4,6 @@
 
 Production-shaped data engineering project that converts synthetic e-commerce orders into financial marts and an automatically provisioned BI dashboard.
 
-![Superset sales dashboard](docs/dashboard.png)
 
 ```mermaid
 flowchart LR
